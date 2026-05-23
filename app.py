@@ -79,7 +79,7 @@ if __name__ == '__main__':
         subject = input('Enter the subject you want to practice for the quiz>>> ')
         level = input('Choose a level: EASY, INTERMEDIATE, or HARD>>> ')
         
-        ai.motivate_user(subject, level)
+        ai.motivate_user(subject=subject, level=level)
 
         total_question = 10
         score = 0
@@ -106,7 +106,7 @@ if __name__ == '__main__':
             
             answer_key[i+1] = questions['answer']
 
-        ai.motivate_user(score)
+        ai.motivate_user(scored=score)
         print(f'Thank you for taking the quiz. Total score: {score}.')
         print(f'Answer key: {answer_key}')
 
